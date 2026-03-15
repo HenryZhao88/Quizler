@@ -1,0 +1,520 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0D2E8402358C712A70F8CABE /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05CE9007840E4835C0C623F1 /* Color+Hex.swift */; };
+		1FBA2FB54BB7DD9D383E17F3 /* BulkImportViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4440118B0E25121B4EAF4F63 /* BulkImportViewModel.swift */; };
+		29B306649D6F37C4CC7DC1E8 /* DeckCreationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E22DD6C4ECEF1D39015C7FBA /* DeckCreationView.swift */; };
+		2A444F65DAC31AE2BBF9A7DD /* DeckListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF2F33370296982DA815A534 /* DeckListViewModel.swift */; };
+		2C07B0D7B124D6CBAA0E38FB /* BulkImportParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 279A1D93DEFF4BBECA0BF6F3 /* BulkImportParser.swift */; };
+		2C45E47C7147CB6BB73D505A /* ProgressBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34D54C295220E0A01FC9D3DA /* ProgressBarView.swift */; };
+		43D31C615B9B3DAF9062779E /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = 674FAD8648234BBDCEB42D1B /* Card.swift */; };
+		5C7CEC646A0EC626017E2FD9 /* DeckDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C07FEB329764340ED70DAD2 /* DeckDetailView.swift */; };
+		8E160E83213532CE76D731A1 /* Deck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 264B874235570AD1553B968F /* Deck.swift */; };
+		A0D6C8AE64277C20E1E4E84E /* BulkImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2C47A5607368509393CBADA /* BulkImportView.swift */; };
+		A9ABDD73E5D83F73B72A24BF /* ModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A10A127FEB610C8931DEE65 /* ModelTests.swift */; };
+		C4219CF211156EAC1780C870 /* StudyViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B095C6F5CAC07F91CC55F21D /* StudyViewModelTests.swift */; };
+		C9ED019CCC3EDFDEDD402355 /* StudyViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 090539175F37E4D0673F1523 /* StudyViewModel.swift */; };
+		D48DB79E8DC825363CF6D945 /* StudyMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11BEEC7EDAEABDFD9F00647B /* StudyMode.swift */; };
+		DE89EB48177A292329F50143 /* QuizlerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F47A79660328B7B7F489DF52 /* QuizlerApp.swift */; };
+		E6FDECBB2FB43807BB833FB4 /* DeckDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D9B6E50808FE56756B0D470 /* DeckDetailViewModel.swift */; };
+		F18083FA61B65A5144D4DB1B /* StudyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4ACBE32A95FB2337F997D9F /* StudyView.swift */; };
+		F52FC77E139B04D7833662FA /* BulkImportParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 684BCF3189277D4B23366B77 /* BulkImportParserTests.swift */; };
+		F543223C54223D6D47451EC0 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCE5453CA348C50B895D886E /* ContentView.swift */; };
+		F741184C2E9F9D2AB572E8F2 /* DeckListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ECF5D4D4AEC2AD2D602C139 /* DeckListView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6E4C28FF1CEB470471AB44DE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4DF2C18DE2C105EA2845E47A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 94251D5A3A7D6E3CF7198B12;
+			remoteInfo = Quizler;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		05CE9007840E4835C0C623F1 /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hex.swift"; sourceTree = "<group>"; };
+		090539175F37E4D0673F1523 /* StudyViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyViewModel.swift; sourceTree = "<group>"; };
+		11BEEC7EDAEABDFD9F00647B /* StudyMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyMode.swift; sourceTree = "<group>"; };
+		264B874235570AD1553B968F /* Deck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Deck.swift; sourceTree = "<group>"; };
+		279A1D93DEFF4BBECA0BF6F3 /* BulkImportParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BulkImportParser.swift; sourceTree = "<group>"; };
+		34D54C295220E0A01FC9D3DA /* ProgressBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressBarView.swift; sourceTree = "<group>"; };
+		3ECF5D4D4AEC2AD2D602C139 /* DeckListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckListView.swift; sourceTree = "<group>"; };
+		4440118B0E25121B4EAF4F63 /* BulkImportViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BulkImportViewModel.swift; sourceTree = "<group>"; };
+		5A10A127FEB610C8931DEE65 /* ModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelTests.swift; sourceTree = "<group>"; };
+		62CB1A51BC03E66B2F880DDF /* QuizlerTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = QuizlerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		674FAD8648234BBDCEB42D1B /* Card.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
+		684BCF3189277D4B23366B77 /* BulkImportParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BulkImportParserTests.swift; sourceTree = "<group>"; };
+		8C07FEB329764340ED70DAD2 /* DeckDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckDetailView.swift; sourceTree = "<group>"; };
+		9D9B6E50808FE56756B0D470 /* DeckDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckDetailViewModel.swift; sourceTree = "<group>"; };
+		9F673FB6F488045E44E71D30 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AF2F33370296982DA815A534 /* DeckListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckListViewModel.swift; sourceTree = "<group>"; };
+		B095C6F5CAC07F91CC55F21D /* StudyViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyViewModelTests.swift; sourceTree = "<group>"; };
+		D4ACBE32A95FB2337F997D9F /* StudyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyView.swift; sourceTree = "<group>"; };
+		DCE5453CA348C50B895D886E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E22DD6C4ECEF1D39015C7FBA /* DeckCreationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeckCreationView.swift; sourceTree = "<group>"; };
+		ECBA6C6E143A823F7C56F3F5 /* Quizler.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Quizler.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F2C47A5607368509393CBADA /* BulkImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BulkImportView.swift; sourceTree = "<group>"; };
+		F47A79660328B7B7F489DF52 /* QuizlerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizlerApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		15FD9BE15AE057D24755F575 = {
+			isa = PBXGroup;
+			children = (
+				AB789F5463733C2E1D4A3B6F /* Quizler */,
+				3EDB36DDBA116940A74CBE99 /* QuizlerTests */,
+				777C8BECDFA10C59200ECCC0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3A99FED101A7AFCBE685CE38 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				674FAD8648234BBDCEB42D1B /* Card.swift */,
+				264B874235570AD1553B968F /* Deck.swift */,
+				11BEEC7EDAEABDFD9F00647B /* StudyMode.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		3EDB36DDBA116940A74CBE99 /* QuizlerTests */ = {
+			isa = PBXGroup;
+			children = (
+				684BCF3189277D4B23366B77 /* BulkImportParserTests.swift */,
+				5A10A127FEB610C8931DEE65 /* ModelTests.swift */,
+				B095C6F5CAC07F91CC55F21D /* StudyViewModelTests.swift */,
+			);
+			path = QuizlerTests;
+			sourceTree = "<group>";
+		};
+		54FB0ECE658970645032A49F /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				34D54C295220E0A01FC9D3DA /* ProgressBarView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		777C8BECDFA10C59200ECCC0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ECBA6C6E143A823F7C56F3F5 /* Quizler.app */,
+				62CB1A51BC03E66B2F880DDF /* QuizlerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		83354AD333DE5BE66BE297C9 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				279A1D93DEFF4BBECA0BF6F3 /* BulkImportParser.swift */,
+				05CE9007840E4835C0C623F1 /* Color+Hex.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		AB789F5463733C2E1D4A3B6F /* Quizler */ = {
+			isa = PBXGroup;
+			children = (
+				9F673FB6F488045E44E71D30 /* Info.plist */,
+				F47A79660328B7B7F489DF52 /* QuizlerApp.swift */,
+				54FB0ECE658970645032A49F /* Components */,
+				3A99FED101A7AFCBE685CE38 /* Models */,
+				83354AD333DE5BE66BE297C9 /* Utilities */,
+				D6E8B39ECAA1B331FB8CCD74 /* ViewModels */,
+				B02E9535F4A985ACE61EEB53 /* Views */,
+			);
+			path = Quizler;
+			sourceTree = "<group>";
+		};
+		B02E9535F4A985ACE61EEB53 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F2C47A5607368509393CBADA /* BulkImportView.swift */,
+				DCE5453CA348C50B895D886E /* ContentView.swift */,
+				E22DD6C4ECEF1D39015C7FBA /* DeckCreationView.swift */,
+				8C07FEB329764340ED70DAD2 /* DeckDetailView.swift */,
+				3ECF5D4D4AEC2AD2D602C139 /* DeckListView.swift */,
+				D4ACBE32A95FB2337F997D9F /* StudyView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D6E8B39ECAA1B331FB8CCD74 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				4440118B0E25121B4EAF4F63 /* BulkImportViewModel.swift */,
+				9D9B6E50808FE56756B0D470 /* DeckDetailViewModel.swift */,
+				AF2F33370296982DA815A534 /* DeckListViewModel.swift */,
+				090539175F37E4D0673F1523 /* StudyViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		94251D5A3A7D6E3CF7198B12 /* Quizler */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 366D568A5D05D7C7F80542F3 /* Build configuration list for PBXNativeTarget "Quizler" */;
+			buildPhases = (
+				A50315A33D0941D6E8E1D74B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Quizler;
+			packageProductDependencies = (
+			);
+			productName = Quizler;
+			productReference = ECBA6C6E143A823F7C56F3F5 /* Quizler.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9BB283CA17AD676FBE2C71DA /* QuizlerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 46310328569687F36E5CCE69 /* Build configuration list for PBXNativeTarget "QuizlerTests" */;
+			buildPhases = (
+				6A697EBDED28C84B071F76C7 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6456B3B045BA3C0069EF4233 /* PBXTargetDependency */,
+			);
+			name = QuizlerTests;
+			packageProductDependencies = (
+			);
+			productName = QuizlerTests;
+			productReference = 62CB1A51BC03E66B2F880DDF /* QuizlerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4DF2C18DE2C105EA2845E47A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					94251D5A3A7D6E3CF7198B12 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					9BB283CA17AD676FBE2C71DA = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = B9D16B3D76AA114118D33486 /* Build configuration list for PBXProject "Quizler" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 15FD9BE15AE057D24755F575;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 777C8BECDFA10C59200ECCC0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				94251D5A3A7D6E3CF7198B12 /* Quizler */,
+				9BB283CA17AD676FBE2C71DA /* QuizlerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6A697EBDED28C84B071F76C7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F52FC77E139B04D7833662FA /* BulkImportParserTests.swift in Sources */,
+				A9ABDD73E5D83F73B72A24BF /* ModelTests.swift in Sources */,
+				C4219CF211156EAC1780C870 /* StudyViewModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A50315A33D0941D6E8E1D74B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2C07B0D7B124D6CBAA0E38FB /* BulkImportParser.swift in Sources */,
+				A0D6C8AE64277C20E1E4E84E /* BulkImportView.swift in Sources */,
+				1FBA2FB54BB7DD9D383E17F3 /* BulkImportViewModel.swift in Sources */,
+				43D31C615B9B3DAF9062779E /* Card.swift in Sources */,
+				0D2E8402358C712A70F8CABE /* Color+Hex.swift in Sources */,
+				F543223C54223D6D47451EC0 /* ContentView.swift in Sources */,
+				8E160E83213532CE76D731A1 /* Deck.swift in Sources */,
+				29B306649D6F37C4CC7DC1E8 /* DeckCreationView.swift in Sources */,
+				5C7CEC646A0EC626017E2FD9 /* DeckDetailView.swift in Sources */,
+				E6FDECBB2FB43807BB833FB4 /* DeckDetailViewModel.swift in Sources */,
+				F741184C2E9F9D2AB572E8F2 /* DeckListView.swift in Sources */,
+				2A444F65DAC31AE2BBF9A7DD /* DeckListViewModel.swift in Sources */,
+				2C45E47C7147CB6BB73D505A /* ProgressBarView.swift in Sources */,
+				DE89EB48177A292329F50143 /* QuizlerApp.swift in Sources */,
+				D48DB79E8DC825363CF6D945 /* StudyMode.swift in Sources */,
+				F18083FA61B65A5144D4DB1B /* StudyView.swift in Sources */,
+				C9ED019CCC3EDFDEDD402355 /* StudyViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6456B3B045BA3C0069EF4233 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 94251D5A3A7D6E3CF7198B12 /* Quizler */;
+			targetProxy = 6E4C28FF1CEB470471AB44DE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0F04440C1CAAA49A1644F3E4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		463099E8710F508CAF6CF4BA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_STYLE = Manual;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.quizler.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Quizler.app/Quizler";
+			};
+			name = Debug;
+		};
+		73B1152E55A5C40743E7E87A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Quizler/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.quizler.app;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		742FAB009DB92F2BCB72E4F7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A706F933B7F4D2AFA649C140 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Quizler/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.quizler.app;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C086362B3219EB176A103787 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_STYLE = Manual;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.quizler.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Quizler.app/Quizler";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		366D568A5D05D7C7F80542F3 /* Build configuration list for PBXNativeTarget "Quizler" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				73B1152E55A5C40743E7E87A /* Debug */,
+				A706F933B7F4D2AFA649C140 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		46310328569687F36E5CCE69 /* Build configuration list for PBXNativeTarget "QuizlerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				463099E8710F508CAF6CF4BA /* Debug */,
+				C086362B3219EB176A103787 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B9D16B3D76AA114118D33486 /* Build configuration list for PBXProject "Quizler" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				742FAB009DB92F2BCB72E4F7 /* Debug */,
+				0F04440C1CAAA49A1644F3E4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4DF2C18DE2C105EA2845E47A /* Project object */;
+}
