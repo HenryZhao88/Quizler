@@ -6,7 +6,6 @@ final class DeckDetailViewModel {
     var selectedMode: StudyMode = .standard
     var showingStudy = false
     var showingBulkImport = false
-    var showingAddCard = false
     var newFront = ""
     var newBack = ""
 
