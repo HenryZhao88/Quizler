@@ -254,4 +254,38 @@ struct StudyViewModelTests {
         vm.swipeRight()
         #expect(vm.deckMasteredCount == 1)
     }
+
+    @Test func swipeLeftResetsFlip() throws {
+        let container = try makeContainer()
+        let deck = makeDeck(cardCount: 3, container: container)
+        let vm = StudyViewModel(deck: deck, mode: .standard, context: container.mainContext)
+        vm.flip()
+        #expect(vm.isFlipped == true)
+
+        vm.swipeLeft()
+
+        #expect(vm.isFlipped == false)
+    }
+
+    @Test func advanceToNextSectionWithNoRemainingGoesToDeckComplete() throws {
+        let container = try makeContainer()
+        let deck = makeDeck(cardCount: 12, container: container)
+        let vm = StudyViewModel(deck: deck, mode: .standard, context: container.mainContext)
+
+        // Master all 10 in section 0
+        for _ in 0..<10 { vm.swipeRight() }
+        // State should be sectionComplete
+        if case .sectionComplete = vm.state { } else {
+            Issue.record("Expected sectionComplete after first section")
+        }
+
+        // Master all 2 in section 1
+        vm.advanceToNextSection()
+        vm.swipeRight(); vm.swipeRight()
+
+        // Should be deckComplete
+        if case .deckComplete = vm.state { } else {
+            Issue.record("Expected deckComplete after all sections exhausted")
+        }
+    }
 }

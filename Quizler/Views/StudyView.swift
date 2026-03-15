@@ -72,7 +72,11 @@ struct StudyView: View {
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
                     Spacer()
-                    Text("Deck: \(vm.deckMasteredCount) / \(vm.deckTotalCount) mastered")
+                    Text("\(vm.currentSectionMasteredCount) / \(vm.currentSectionTotalCount)")
+                        .font(.subheadline.monospacedDigit())
+                        .foregroundStyle(.secondary)
+                    Spacer()
+                    Text("Deck: \(vm.deckMasteredCount) / \(vm.deckTotalCount)")
                         .font(.caption)
                         .foregroundStyle(.secondary)
                 }

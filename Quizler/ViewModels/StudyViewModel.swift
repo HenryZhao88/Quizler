@@ -39,6 +39,18 @@ final class StudyViewModel {
     var deckMasteredCount: Int { deck.cards.filter(\.isMastered).count }
     var deckTotalCount: Int { deck.cards.count }
 
+    /// Total card count in the current section (mastered + unmastered)
+    var currentSectionTotalCount: Int {
+        guard currentSectionIndex < sections.count else { return 0 }
+        return sections[currentSectionIndex].count
+    }
+
+    /// Number of cards mastered in the current section
+    var currentSectionMasteredCount: Int {
+        guard currentSectionIndex < sections.count else { return 0 }
+        return sections[currentSectionIndex].filter(\.isMastered).count
+    }
+
     // MARK: - Init
 
     init(deck: Deck, mode: StudyMode, context: ModelContext) {
