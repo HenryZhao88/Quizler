@@ -7,6 +7,8 @@ struct StudyCardView: View {
     let onSwipeRight: () -> Void
     let onSwipeLeft: () -> Void
 
+    private let swipeAnimationDuration: TimeInterval = 0.25
+
     @State private var dragOffset: CGSize = .zero
     @State private var isDragging = false
 
@@ -154,18 +156,18 @@ struct StudyCardView: View {
         let threshold: CGFloat = 80
         if translation.width > threshold {
             // Animate off-screen right then trigger action
-            withAnimation(.easeOut(duration: 0.25)) {
+            withAnimation(.easeOut(duration: swipeAnimationDuration)) {
                 dragOffset = CGSize(width: 500, height: 0)
             }
-            DispatchQueue.main.asyncAfter(deadline: .now() + 0.25) {
+            DispatchQueue.main.asyncAfter(deadline: .now() + swipeAnimationDuration) {
                 dragOffset = .zero
                 onSwipeRight()
             }
         } else if translation.width < -threshold {
-            withAnimation(.easeOut(duration: 0.25)) {
+            withAnimation(.easeOut(duration: swipeAnimationDuration)) {
                 dragOffset = CGSize(width: -500, height: 0)
             }
-            DispatchQueue.main.asyncAfter(deadline: .now() + 0.25) {
+            DispatchQueue.main.asyncAfter(deadline: .now() + swipeAnimationDuration) {
                 dragOffset = .zero
                 onSwipeLeft()
             }

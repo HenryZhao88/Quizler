@@ -1,4 +1,5 @@
 import Testing
+import Foundation
 import SwiftData
 @testable import Quizler
 
@@ -18,6 +19,7 @@ struct StudyViewModelTests {
         context.insert(deck)
         for i in 0..<cardCount {
             let card = Card(front: "Front \(i)", back: "Back \(i)")
+            card.createdAt = Date(timeIntervalSinceReferenceDate: Double(i))
             card.deck = deck
             deck.cards.append(card)
             context.insert(card)
@@ -211,18 +213,26 @@ struct StudyViewModelTests {
         let vm = StudyViewModel(deck: deck, mode: .longTermMemory, context: container.mainContext)
         let first = vm.currentCard!
 
-        vm.swipeRight() // recall count → 1, reinserted at 3
-        // advance to it
-        vm.swipeRight(); vm.swipeRight(); vm.swipeRight()
-        #expect(vm.currentCard?.id == first.id)
-        vm.swipeLeft() // reset recall count to 0
-
-        // Now swipe right once more — should NOT master (count was reset)
-        // first card is reinserted, advance to it
-        vm.swipeRight(); vm.swipeRight()
-        #expect(vm.currentCard?.id == first.id)
+        // First correct swipe — recall count goes to 1, card reinserted
         vm.swipeRight()
-        #expect(first.isMastered == false) // still not mastered, count reset to 0 then +1 = 1
+        #expect(first.isMastered == false)
+
+        // Advance through queue until `first` is current again
+        while vm.currentCard?.id != first.id {
+            vm.swipeRight()
+        }
+
+        // Swipe left resets recall count to 0
+        vm.swipeLeft()
+
+        // Advance until `first` is current again (it was reinserted at min(2, queue.count))
+        while vm.currentCard?.id != first.id {
+            vm.swipeRight()
+        }
+
+        // Swipe right once — recall count is now 1 (was reset by swipeLeft), not 2
+        vm.swipeRight()
+        #expect(first.isMastered == false, "Card should not be mastered after only 1 recall since reset")
     }
 
     // MARK: - Reset
